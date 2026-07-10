@@ -1,5 +1,10 @@
 # GymStack — Pricing Calculator Landing Page (Demo)
 
+## Live demo
+
+https://upwork-demo-w6-landing-page-with-in.vercel.app
+
+
 A single-page marketing site for a fictional multi-location gym management
 SaaS, built as a 1–3 hour prototype. It demonstrates a polished,
 production-quality landing page with a fully client-side interactive pricing
